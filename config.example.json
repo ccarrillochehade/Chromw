@@ -1,0 +1,5 @@
+{
+  "_comment": "Copy to config.json (gitignored). All fields are optional.",
+  "chromium_path": "",
+  "port": 9222
+}

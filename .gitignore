@@ -1,0 +1,11 @@
+config.json
+cdp-profile/
+.playwright-mcp/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.vscode/
+.idea/
